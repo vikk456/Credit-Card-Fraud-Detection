@@ -1,6 +1,8 @@
+# Core pipeline (CreditCardAnamoly.ipynb)
 pandas
 numpy
 scikit-learn
+imbalanced-learn   # SMOTE and the imblearn Pipeline used in cross-validation
+xgboost>=2.0       # README results and the base_score behaviour assume 2.0 or later
 matplotlib
-seaborn
 tensorflow
